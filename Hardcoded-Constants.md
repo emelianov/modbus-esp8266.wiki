@@ -26,7 +26,7 @@ Default Modbus server port
 
 ```#define MODBUSIP_TIMEOUT 1000```
 
-Modbus transaction timeout. If no responce received from server within ```MODBUSIP_TIMEOUT``` transaction will be dropped from waiting queue.
+ModbusIP transaction timeout. If no responce received from server within ```MODBUSIP_TIMEOUT``` transaction will be dropped from waiting queue.
 
 ```#define MODBUSIP_UNIT	  255```
 
@@ -42,8 +42,22 @@ Maximum client or server connections. Limited to 4 by ESP8266 SDK/hardware.
 
 ```#define MODBUSIP_ADD_REG```
 
-If defined non-existing registers will be added during ```pullHreg/pullCoil/..``` calls.
+If defined non-existing registers will be added during ```pullHreg/pullCoil/..``` ModbusIP calls.
 
 ```#define MODBUSIP_UNIQUE_CLIENTS```
 
 ```#define MODBUSIP_MAX_READMS 100```
+
+## ModbusRTU.h
+
+```#define MODBUSRTU_BROADCAST 0``
+
+```#define MODBUSRTU_RESERVE 248```
+
+```#define MODBUSRTU_SERIAL_BUFFER 256```
+
+```#define MODBUSRTU_MAX_TIME 10```
+
+```#define MODBUSRTU_TIMEOUT 1000```
+
+```#define MODBUSRTU_ADD_REG```
